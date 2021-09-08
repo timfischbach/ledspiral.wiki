@@ -1,0 +1,1 @@
+Mode 255 - 250: All LEDs glow at the color selected through R G B channels
