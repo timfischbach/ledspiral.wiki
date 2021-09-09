@@ -5,7 +5,7 @@
 * [DMX Channel Description](https://github.com/timfischbach/ledspiral/wiki/DMX-Channel-Description)
 
 **DMX Values & Effects**
-* [Mode: 255-250]()
+* [Mode: 255-250](https://github.com/timfischbach/ledspiral/wiki/Mode-255---250)
 * [Mode: 249-240]()
 * [Mode: 239-230]()
 * [Mode: 229-220]()
