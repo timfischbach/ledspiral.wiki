@@ -1,10 +1,11 @@
-* Channel 1: Mode
-* Channel 2: Color R or palette pick (depends on Mode)
-* Channel 3: Color G or deactivated (depends on Mode)
-* Channel 4: Color B or deactivated (depends on Mode)
-* Channel 5: Speed
-* Channel 6: Strobe
+* Channel 1: Mode: Selects the effect to be shown
+* Channel 2: Color R or palette pick (depends on Mode): Selects color / palette
+* Channel 3: Color G or deactivated (depends on Mode): Selects color
+* Channel 4: Color B or deactivated (depends on Mode): Selects color
+* Channel 5: Speed: changes speed of the current effect
+* Channel 6: Strobe: strobes current effect. THIS WORKS WITH ALL EFFECTS!!! :D
 
 On every mode in this wiki, you'll find a note, which tells you if it's using RGB channels or using palette pick only.
 RGB = yes: RGB channels work for color change
 RGB = no: Channel 2 is activated for Color Palette pick; Channel 3 & 4 are deactivated
+
