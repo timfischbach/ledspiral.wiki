@@ -1,0 +1,1 @@
+![](https://github.com/timfischbach/ledspiral/blob/master/wikigifs/Simple%20Schematic.png)
