@@ -1,4 +1,4 @@
-Multiple Palettes with random effects.
+Multiple Palettes with random effects. (RGB = no)
 
 |R channel value| Palette number|
 | ------------- | ------------- |
