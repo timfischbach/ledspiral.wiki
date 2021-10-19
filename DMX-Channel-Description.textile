@@ -3,7 +3,7 @@
 * Channel 3: Color G or deactivated (depends on Mode): Selects color
 * Channel 4: Color B or deactivated (depends on Mode): Selects color
 * Channel 5: Speed: changes speed of the current effect
-* Channel 6: Strobe: strobes current effect. The more higher the channel value is, the faster it strobes. THIS WORKS WITH ALL EFFECTS!!! :D
+* Channel 6: Strobe: strobes current effect. The higher the channel value is, the faster it strobes. THIS WORKS WITH ALL EFFECTS!!! :D
 
 On every mode in this wiki, you'll find a note, which tells you if it's using RGB channels or using palette pick only.
 RGB = yes: RGB channels work for color change
